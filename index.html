@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <script>
+    document.documentElement.className += " js";
+    try {
+      var t = localStorage.getItem("theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      document.documentElement.setAttribute("data-theme", t);
+    } catch (e) { document.documentElement.setAttribute("data-theme", "light"); }
+  </script>
+  <!-- EDIT: title and description are what Google shows in search results -->
+  <title>Saurabh Charbhare | B.Tech CSE Student and Mathematics Teacher</title>
+  <meta name="description" content="Saurabh Charbhare is a B.Tech Computer Science student and mathematics teacher. See his skills, projects, achievements and contact details.">
+  <!-- EDIT: replace with your real website address after publishing -->
+  <link rel="canonical" href="https://YOUR-SITE-URL/">
+  <meta property="og:title" content="Saurabh Charbhare | Portfolio">
+  <meta property="og:description" content="B.Tech CSE student, mathematics teacher and project builder.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://YOUR-SITE-URL/">
+  <meta name="claude:search" content="Personal portfolio website of Saurabh Charbhare, a B.Tech computer science student and mathematics teacher. Designed like a school notebook with ruled paper, tape, stickers and sticky notes. Interactive page with a typing headline, tabbed quick facts, filterable skills, a project card, achievements, contact details and a message form. Has a light and dark theme toggle.">
+  <meta name="theme-color" content="#f4efe1">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Caveat:wght@500;700&family=Newsreader:opsz,wght@6..72,400;6..72,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Saurabh Charbhare",
+    "url": "https://YOUR-SITE-URL/",
+    "jobTitle": "Mathematics Teacher and B.Tech CSE Student",
+    "sameAs": ["https://www.instagram.com/saurabhcharbahre", "https://www.linkedin.com/in/saurabh-charbhare", "https://github.com/saurabhcharbhare"]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <header class="top">
+    <a class="brand" href="#top">Saurabh<span>.</span></a>
+    <nav id="nav" aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#achievements">Achievements</a>
+      <a href="#contact" class="nav-contact">Contact</a>
+    </nav>
+    <button class="theme" id="theme" type="button" aria-label="Switch between light and dark theme"><span id="theme-label">Dark</span></button>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <p class="scribble hello">hello, I'm</p>
+          <h1><span class="name">Saurabh Charbhare</span></h1>
+          <p class="role">I am a <span id="typed">B.Tech CSE student</span><span class="caret" aria-hidden="true"></span></p>
+          <p class="lead">I study Computer Science and Engineering, teach mathematics, and build projects to learn by doing.</p>
+          <ul class="stickers">
+            <li>B.Tech CSE</li>
+            <li>Maths teacher</li>
+            <li>Project builder</li>
+          </ul>
+          <p class="actions">
+            <a class="btn primary" href="#projects" data-track="hero-projects">View my work</a>
+            <a class="btn ghost" href="#contact" data-track="hero-contact">Contact me</a>
+          </p>
+          <div class="followrow">
+            <span class="scribble">follow me:</span>
+            <a class="chip-link" href="https://www.instagram.com/saurabhcharbahre" target="_blank" rel="noopener" data-track="hero-instagram">Instagram</a>
+            <a class="chip-link" href="https://www.linkedin.com/in/saurabh-charbhare" target="_blank" rel="noopener" data-track="hero-linkedin">LinkedIn</a>
+            <a class="chip-link" href="https://github.com/saurabhcharbhare" target="_blank" rel="noopener" data-track="hero-github">GitHub</a>
+          </div>
+        </div>
+
+        <div class="panel" aria-label="Quick facts">
+          <div class="tabs" role="tablist" aria-label="About me in brief">
+            <button role="tab" id="tab-study" aria-selected="true" aria-controls="pane-study" data-pane="study">Study</button>
+            <button role="tab" id="tab-teach" aria-selected="false" aria-controls="pane-teach" data-pane="teach" tabindex="-1">Teach</button>
+            <button role="tab" id="tab-build" aria-selected="false" aria-controls="pane-build" data-pane="build" tabindex="-1">Build</button>
+          </div>
+          <!-- EDIT: keep these short and true -->
+          <div class="pane" role="tabpanel" id="pane-study" aria-labelledby="tab-study">
+            <h2>Studying</h2>
+            <p>B.Tech in Computer Science and Engineering. Learning Python, Java, C, data science and machine learning.</p>
+          </div>
+          <div class="pane" role="tabpanel" id="pane-teach" aria-labelledby="tab-teach" hidden>
+            <h2>Teaching</h2>
+            <p>I teach mathematics and enjoy turning hard ideas into simple steps.</p>
+          </div>
+          <div class="pane" role="tabpanel" id="pane-build" aria-labelledby="tab-build" hidden>
+            <h2>Building</h2>
+            <p>Delivery Time Prediction, a machine learning project with a Flask backend on Render.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="block reveal">
+      <div class="wrap two">
+        <div>
+          <h2 class="title">About me</h2>
+          <!-- EDIT: write in your own words -->
+          <p>I am a B.Tech student of Computer Science and Engineering, and I also teach mathematics.</p>
+          <p>I enjoy turning ideas into working software, from machine learning projects to practical tools. My goal is to become a software engineer and, later, build a company of my own.</p>
+        </div>
+        <dl class="facts">
+          <div><dt>Education</dt><dd>B.Tech, Computer Science and Engineering</dd></div>
+          <div><dt>Teaching</dt><dd>Mathematics</dd></div>
+          <div><dt>Goal</dt><dd>Software engineer, then founder</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="skills" class="block alt reveal">
+      <div class="wrap">
+        <h2 class="title">Skills</h2>
+        <!-- EDIT: keep only what is true for you -->
+        <div class="filters" role="group" aria-label="Filter skills">
+          <button type="button" class="filter on" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" class="filter" data-filter="code" aria-pressed="false">Code</button>
+          <button type="button" class="filter" data-filter="data" aria-pressed="false">Data and AI</button>
+          <button type="button" class="filter" data-filter="teach" aria-pressed="false">Teaching</button>
+        </div>
+        <ul class="skills" id="skill-list">
+          <li data-cat="code"><b>Python</b><span>Code</span></li>
+          <li data-cat="code"><b>Java</b><span>Code</span></li>
+          <li data-cat="code"><b>C</b><span>Code</span></li>
+          <li data-cat="data"><b>Data science</b><span>Data and AI</span></li>
+          <li data-cat="data"><b>Machine learning</b><span>Data and AI</span></li>
+          <li data-cat="teach"><b>Teaching mathematics</b><span>Teaching</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects" class="block reveal">
+      <div class="wrap">
+        <h2 class="title">Projects</h2>
+        <!-- EDIT: copy one <article> block for each new project -->
+        <article class="project">
+          <div class="project-head">
+            <h3>Delivery Time Prediction</h3>
+            <p class="tags"><span>Python</span><span>Flask</span><span>Machine learning</span></p>
+          </div>
+          <p>A machine learning project that predicts how long a delivery will take.</p>
+          <button class="toggle" type="button" id="project-toggle" aria-expanded="false" aria-controls="project-more" data-track="project-details">Show details</button>
+          <div class="more" id="project-more" hidden>
+            <ul>
+              <li><b>Frontend</b> hosted on GitHub Pages</li>
+              <li><b>Backend</b> Flask API hosted on Render</li>
+              <li><b>Model</b> built with Python</li>
+            </ul>
+          </div>
+          <p class="actions"><a class="btn small primary" href="https://github.com/saurabhcharbhare" target="_blank" rel="noopener" data-track="project-delivery-code">See the code on GitHub</a></p>
+        </article>
+      </div>
+    </section>
+
+    <section id="achievements" class="block alt reveal">
+      <div class="wrap">
+        <h2 class="title">Achievements</h2>
+        <!-- EDIT: add real certificates and awards. Copy one <li> per item. -->
+        <ol class="timeline">
+          <li><b>Built and deployed a machine learning web app</b><span>Delivery Time Prediction, with a Flask backend on Render and a GitHub Pages frontend.</span></li>
+          <li><b>Pursuing B.Tech in Computer Science and Engineering</b><span>Currently studying.</span></li>
+          <!-- <li><b>YOUR CERTIFICATE OR AWARD</b><span>Issuer and year.</span></li> -->
+        </ol>
+      </div>
+    </section>
+
+    <section id="contact" class="block reveal">
+      <div class="wrap two">
+        <div>
+          <h2 class="title">Contact me</h2>
+          <p>Have a question or a project idea? Write to me or find me on social media.</p>
+          <div class="mail">
+            <a class="textlink" href="mailto:saurabhcharbhare@gmail.com" data-track="email-link">saurabhcharbhare@gmail.com</a>
+            <button class="copy" id="copy-email" type="button" data-track="copy-email">Copy</button>
+          </div>
+          <p class="actions">
+            <a class="btn small" href="https://www.instagram.com/saurabhcharbahre" target="_blank" rel="noopener" data-track="instagram-button">Instagram</a>
+            <a class="btn small" href="https://www.linkedin.com/in/saurabh-charbhare" target="_blank" rel="noopener" data-track="linkedin-button">LinkedIn</a>
+            <a class="btn small" href="https://github.com/saurabhcharbhare" target="_blank" rel="noopener" data-track="github-button">GitHub</a>
+            <!-- WhatsApp number assumes India (+91) -->
+            <a class="btn small" href="https://wa.me/917249539373" target="_blank" rel="noopener" data-track="whatsapp-button">WhatsApp</a>
+          </p>
+        </div>
+
+        <form id="contact-form" novalidate>
+          <label for="name">Your name</label>
+          <input id="name" name="name" type="text" autocomplete="name" required maxlength="80">
+          <label for="email">Your email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required maxlength="120">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required maxlength="1000"></textarea>
+          <div class="trap" aria-hidden="true">
+            <label for="website">Leave this empty</label>
+            <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+          </div>
+          <button class="btn primary" type="submit">Send message</button>
+          <p id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p class="made">Created by Saurabh Charbhare</p>
+      <p class="privacy">This site counts visits and clicks to see which links work. It does not store your IP address or personal details, unless you send a message.</p>
+    </div>
+  </footer>
+
+  <div class="followbar" id="followbar" hidden>
+    <p>Liked this? Follow along.</p>
+    <div class="actions">
+      <a class="btn small" href="https://www.instagram.com/saurabhcharbahre" target="_blank" rel="noopener" data-track="bar-instagram">Instagram</a>
+      <a class="btn small primary" href="https://www.linkedin.com/in/saurabh-charbhare" target="_blank" rel="noopener" data-track="bar-linkedin">LinkedIn</a>
+      <button class="close" id="followclose" type="button" aria-label="Close follow bar">Close</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

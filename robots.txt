@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# EDIT: replace with your real website address
+Sitemap: https://YOUR-SITE-URL/sitemap.xml
